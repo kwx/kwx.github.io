@@ -99,10 +99,12 @@ var itemList = [
         "title": "其他",
         "web": [
             { "name": "OpenGameArt", "url": "http://www.opengameart.org/" },
+            { "name": "Spriters-Resource", "url": "https://www.spriters-resource.com/" },
             { "name": "EasyIcon", "url": "http://www.easyicon.net/" },
             { "name": "爱给素材", "url": "https://www.aigei.com/" },
             { "name": "天气预报", "url": "https://wttr.in/" },
-            { "name": "Giphy[GIF]", "url": "https://giphy.com/apps/giphy" }
+            { "name": "Giphy[GIF]", "url": "https://giphy.com/apps/giphy" },
+            { "name": "CG Joy", "url": "https://www.cgjoy.com/" }
         ]
     },
     {
