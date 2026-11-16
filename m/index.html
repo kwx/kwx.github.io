@@ -21,35 +21,17 @@ a:hover {text-decoration: none;}
 .list_ul li a { color:#333;}
 .list_ul li a:hover { text-decoration:underline;}
 .list_ul li span { display:block; width:33%; height:24px; line-height:24px; overflow:hidden;}
+.search_box { margin:8px 10px;}
+.search_box input { width:100%; box-sizing:border-box; height:30px; padding:0 10px; border:1px solid #ddd; background:#fff; font-size:12px; color:#333; outline:none;}
+.search_box input:focus { border-color:#aaa;}
 
 </style>
 </head>
 
 <body>
+<div class="search_box"><input class="search_input" type="text" placeholder="搜索书签..."></div>
 <ul class="list_ul"></ul>
 </body>
 </html>
 <script src="../js/cfg.js"></script>
-<script type="text/javascript">
-    function generateLinksHTML(itemList) {
-        var html = '';
-        for (var i = 0; i < itemList.length; i++) {
-            var item = itemList[i];
-            if (i % 2 == 0) {
-                html += '<li class="bg">';
-            } else {
-                html += '<li>';
-            }
-            html += '<h2>' + item.title + '</h2>';
-            html += '<div class="span_box">';
-            item["web"].forEach(function(link) {
-                html += '<span><a href="' + link.url + '" target="_blank">' + link.name + '</a></span>';
-            });
-            html += '</div>';
-            html += '</li>';
-        }
-        return html;
-    }
-    var listUl = document.querySelector('.list_ul');
-    listUl.innerHTML = generateLinksHTML(itemList);
-</script>
+<script src="../js/main.js"></script>

@@ -7,25 +7,97 @@ var itemList = [
         ]
     },
     {
-        "title": "数据仓库",
+        "title": "科技资讯",
         "web": [
-            { "name": "Github", "url": "https://www.github.com" },
-            { "name": "开源中国", "url": "https://git.oschina.net/" },
+            { "name": "36氪", "url": "https://www.36kr.com/" },
+            { "name": "量子位", "url": "https://www.qbitai.com/" },
+            { "name": "机器之心", "url": "https://www.jiqizhixin.com/" },
+            { "name": "IT之家", "url": "https://www.ithome.com/" },
+            { "name": "HackerNews", "url": "https://news.ycombinator.com/" },
+            { "name": "HackerNewsCN", "url": "https://www.supertechfans.com/cn" },
+            { "name": "InfoQ", "url": "https://www.infoq.cn/" }
+        ]
+    },
+    {
+        "title": "AI 对话",
+        "web": [
+            { "name": "ChatGPT", "url": "https://chatgpt.com/" },
+            { "name": "Claude", "url": "https://claude.ai/" },
+            { "name": "Gemini", "url": "https://gemini.google.com/" },
+            { "name": "Grok", "url": "https://grok.com/" },
+            { "name": "DeepSeek", "url": "https://chat.deepseek.com/" },
+            { "name": "千问", "url": "https://www.qianwen.com/" },
+            { "name": "Kimi", "url": "https://www.kimi.com/" },
+            { "name": "文心", "url": "https://wenxin.baidu.com/" },
+            { "name": "豆包", "url": "https://www.doubao.com/chat" },
+            { "name": "元宝", "url": "https://yuanbao.tencent.com/chat" },
+            { "name": "智谱清言", "url": "https://chatglm.cn/" },
+            { "name": "Perplexity", "url": "https://www.perplexity.ai/" },
+            { "name": "秘塔AI搜索", "url": "https://metaso.cn/" }
+        ]
+    },
+    {
+        "title": "AI 编程",
+        "web": [
+            { "name": "Cursor", "url": "https://cursor.com/" },
+            { "name": "Windsurf", "url": "https://windsurf.com/" },
+            { "name": "Copilot", "url": "https://github.com/features/copilot" },
+            { "name": "Qoder", "url": "https://qoder.com/" },
+            { "name": "v0", "url": "https://v0.app/" },
+            { "name": "方舟-CodingPlan", "url": "https://www.volcengine.com/activity/codingplan" }
+        ]
+    },
+    {
+        "title": "AI 平台",
+        "web": [
+            { "name": "DeepSeek(开放平台)", "url": "https://platform.deepseek.com/" },
+            { "name": "智谱开放平台", "url": "https://bigmodel.cn/" },
+            { "name": "OpenRouter", "url": "https://openrouter.ai/" },
+            { "name": "Hugging Face", "url": "https://huggingface.co/" },
+            { "name": "HF 镜像", "url": "https://hf-mirror.com/" },
+            { "name": "魔塔社区", "url": "https://www.modelscope.cn/aigc" },
+            { "name": "Ollama", "url": "https://ollama.com/" },
+            { "name": "LM Studio", "url": "https://lmstudio.ai/" },
+            { "name": "LangChain", "url": "https://www.langchain.com/" },
+            { "name": "MCP", "url": "https://modelcontextprotocol.io/" },
+            { "name": "Dify", "url": "https://dify.ai/" }
+        ]
+    },
+    {
+        "title": "效率服务",
+        "web": [
+            { "name": "欧陆词典", "url": "https://dict.eudic.net/" },
+            { "name": "Google云端硬盘", "url": "https://drive.google.com/" },
+            { "name": "印象笔记", "url": "https://www.yinxiang.com/" },
+            { "name": "网易云阅读", "url": "https://yuedu.163.com/" },
+            { "name": "163邮箱", "url": "https://mail.163.com/" }
+        ]
+    },
+    {
+        "title": "代码托管",
+        "web": [
+            { "name": "Github", "url": "https://www.github.com/" },
+            { "name": "Gitee", "url": "https://gitee.com/" },
             { "name": "Bitbucket", "url": "https://bitbucket.org/" }
         ]
     },
     {
-        "title": "LLM",
+        "title": "编程文档",
         "web": [
-            { "name": "DeepSeek", "url": "https://chat.deepseek.com" },
-            { "name": "DeepSeek(开放平台)", "url": "https://platform.deepseek.com/" },
-            { "name": "智谱", "url": "https://bigmodel.cn/" },
-            { "name": "豆包", "url": "https://www.doubao.com/chat" },
-            { "name": "元宝", "url": "https://yuanbao.tencent.com/chat" },
-            { "name": "百度 Chat", "url": "https://chat.baidu.com/" },
-            { "name": "qoder", "url": "https://qoder.com/" },
-            { "name": "方舟-CodingPlan", "url": "https://www.volcengine.com/activity/codingplan" },
-            { "name": "魔塔社区", "url": "https://www.modelscope.cn/aigc/home" }
+            { "name": ".Net 文档", "url": "https://learn.microsoft.com/zh-cn/dotnet/" },
+            { "name": "c# 教程", "url": "https://learn.microsoft.com/zh-cn/dotnet/csharp/tour-of-csharp/" },
+            { "name": "cheat.sh", "url": "https://cheat.sh/" },
+            { "name": "Python 语法参考", "url": "https://www.runoob.com/python3/python3-tutorial.html" },
+            { "name": "Unity Cg Programming", "url": "https://en.wikibooks.org/wiki/Cg_Programming/Unity" },
+            { "name": "Haskell 手册", "url": "https://www.haskell.org/hoogle" },
+            { "name": "Lua 语法参考", "url": "https://www.runoob.com/lua/lua-tutorial.html" },
+            { "name": "Redis 教程", "url": "https://www.runoob.com/redis/redis-tutorial.html" },
+            { "name": "Linux 命令大全", "url": "https://www.runoob.com/linux/linux-command-manual.html" },
+            { "name": "Git参考", "url": "https://git-scm.com/" },
+            { "name": "Php 手册", "url": "https://www.php.net/manual/zh/" },
+            { "name": "GatewayWorker 手册", "url": "https://www.workerman.net/doc/gateway-worker/" },
+            { "name": "swoole 官网", "url": "https://www.swoole.com/" },
+            { "name": "swoole 文档", "url": "https://wiki.swoole.com/" }
         ]
     },
     {
@@ -34,93 +106,54 @@ var itemList = [
             { "name": "Unity3D官网", "url": "https://unity.com/" },
             { "name": "Unity3D-assetstore", "url": "https://assetstore.unity.com/" },
             { "name": "Unity 社区", "url": "https://developer.unity.cn/" },
-            { "name": "Unity3D-China", "url": "http://www.u3dchina.com/" }
+            { "name": "Bugly", "url": "https://bugly.qq.com/v2/index" }
         ]
     },
     {
-        "title": "社区",
+        "title": "素材资源",
         "web": [
-            { "name": "CSDN", "url": "http://www.csdn.net/" },
-            { "name": "Stackoverflow", "url": "https://stackoverflow.com" },
+            { "name": "OpenGameArt", "url": "https://opengameart.org/" },
+            { "name": "Spriters-Resource", "url": "https://www.spriters-resource.com/" },
+            { "name": "爱给素材", "url": "https://www.aigei.com/" },
+            { "name": "CG Joy", "url": "https://www.cgjoy.com/" },
+            { "name": "Giphy[GIF]", "url": "https://giphy.com/" }
+        ]
+    },
+    {
+        "title": "社区问答",
+        "web": [
+            { "name": "CSDN", "url": "https://www.csdn.net/" },
+            { "name": "Stackoverflow", "url": "https://stackoverflow.com/" },
             { "name": "Segmentfault", "url": "https://segmentfault.com/" },
-            { "name": "Quora", "url": "https://www.quora.com/" },
-            { "name": "掘金", "url": "https://juejin.im/" },
-            { "name": "HackerNewsCN", "url": "https://supertechfans.com/cn" },
-            { "name": "InfoQ", "url": "https://www.infoq.cn" },
+            { "name": "掘金", "url": "https://juejin.cn/" },
+            { "name": "Quora", "url": "https://www.quora.com/" }
         ]
     },
     {
-        "title": "编程文档",
+        "title": "在线工具",
         "web": [
-            { "name": ".Net 文档", "url": "https://learn.microsoft.com/zh-cn/dotnet/" },
-            { "name": "c# 教程", "url": "https://learn.microsoft.com/zh-cn/dotnet/csharp/tour-of-csharp/" },
-            { "name": "cheat.sh", "url": "https://cheat.sh" },
-            { "name": "Python 语法参考", "url": "https://www.runoob.com/python3/python3-tutorial.html" },
-            { "name": "Unity Cg Programming", "url": "http://en.wikibooks.org/wiki/Cg_Programming/Unity" },
-            { "name": "Haskell 手册", "url": "https://www.haskell.org/hoogle" },
-            { "name": "Lua 语法参考", "url": "http://www.runoob.com/lua/lua-tutorial.html" },
-            { "name": "Redis 教程", "url": "http://www.runoob.com/redis/redis-tutorial.html" },
-            { "name": "Linux 命令大全", "url": "https://www.runoob.com/linux/linux-command-manual.html" }
+            { "name": "Json解析", "url": "https://www.json.cn/" },
+            { "name": "时间戳转换", "url": "https://tool.chinaz.com/Tools/unixtime.aspx" },
+            { "name": "天气预报", "url": "https://wttr.in/" }
         ]
     },
     {
         "title": "娱乐",
         "web": [
             { "name": "腾讯视频", "url": "https://v.qq.com/" },
-            { "name": "电影天堂", "url": "https://www.dy2018.com/" },
-            { "name": "爱奇艺", "url": "http://www.iqiyi.com/" },
-            { "name": "YouTube", "url": "https://www.youtube.com" },
+            { "name": "电影天堂", "url": "https://www.dytt8899.com/" },
+            { "name": "爱奇艺", "url": "https://www.iqiyi.com/" },
+            { "name": "YouTube", "url": "https://www.youtube.com/" },
             { "name": "哔哩哔哩", "url": "https://www.bilibili.com/" },
             { "name": "CCTV5", "url": "https://tv.cctv.com/cctv5/" }
-        ]
-    },
-    {
-        "title": "工具",
-        "web": [
-            { "name": "欧陆词典", "url": "https://dict.eudic.net/" },
-            { "name": "Google云端硬盘", "url": "https://drive.google.com" },
-            { "name": "Git参考", "url": "http://git-scm.com/" },
-            { "name": "Json解析", "url": "http://json.cn" },
-            { "name": "站长工具", "url": "http://tool.chinaz.com/Tools/unixtime.aspx" },
-            { "name": "印象笔记", "url": "https://www.yinxiang.com/" },
-            { "name": "网易云阅读", "url": "http://yuedu.163.com/" },
-            { "name": "163邮箱", "url": "http://mail.163.com" }
-        ]
-    },
-    {
-        "title": "工作",
-        "web": [
-            { "name": "phpAdmin 本地", "url": "http://127.0.0.1/phpmyadmin" },
-            { "name": "bugly", "url": "https://bugly.qq.com/v2/index" }
-        ]
-    },
-    {
-        "title": "其他",
-        "web": [
-            { "name": "OpenGameArt", "url": "http://www.opengameart.org/" },
-            { "name": "Spriters-Resource", "url": "https://www.spriters-resource.com/" },
-            { "name": "EasyIcon", "url": "http://www.easyicon.net/" },
-            { "name": "爱给素材", "url": "https://www.aigei.com/" },
-            { "name": "天气预报", "url": "https://wttr.in/" },
-            { "name": "Giphy[GIF]", "url": "https://giphy.com/apps/giphy" },
-            { "name": "CG Joy", "url": "https://www.cgjoy.com/" }
         ]
     },
     {
         "title": "购物",
         "web": [
             { "name": "淘宝", "url": "https://www.taobao.com/" },
-            { "name": "京东", "url": "http://www.jd.com/" },
-            { "name": "当当", "url": "http://www.dangdang.com/" }
-        ]
-    },
-    {
-        "title": "PHP 相关",
-        "web": [
-            { "name": "Php 语法参考", "url": "http://www.w3cschool.cc/php/php-tutorial.html" },
-            { "name": "GatewayWorker 手册", "url": "http://doc2.workerman.net" },
-            { "name": "swoole 官网", "url": "https://www.swoole.com" },
-            { "name": "swoole 文档", "url": "https://wiki.swoole.com" }
+            { "name": "京东", "url": "https://www.jd.com/" },
+            { "name": "当当", "url": "https://www.dangdang.com/" }
         ]
     }
 ];
