@@ -21,15 +21,15 @@ var itemList = [
     {
         "title": "AI 对话",
         "web": [
+            { "name": "DeepSeek", "url": "https://chat.deepseek.com/" },
+            { "name": "豆包", "url": "https://www.doubao.com/chat" },
+            { "name": "千问", "url": "https://www.qianwen.com/" },
             { "name": "ChatGPT", "url": "https://chatgpt.com/" },
             { "name": "Claude", "url": "https://claude.ai/" },
             { "name": "Gemini", "url": "https://gemini.google.com/" },
             { "name": "Grok", "url": "https://grok.com/" },
-            { "name": "DeepSeek", "url": "https://chat.deepseek.com/" },
-            { "name": "千问", "url": "https://www.qianwen.com/" },
             { "name": "Kimi", "url": "https://www.kimi.com/" },
             { "name": "文心", "url": "https://wenxin.baidu.com/" },
-            { "name": "豆包", "url": "https://www.doubao.com/chat" },
             { "name": "元宝", "url": "https://yuanbao.tencent.com/chat" },
             { "name": "智谱清言", "url": "https://chatglm.cn/" },
             { "name": "Perplexity", "url": "https://www.perplexity.ai/" },
